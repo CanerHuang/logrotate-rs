@@ -1,0 +1,13 @@
+[package]
+name = "logrotate"
+version = "0.1.0"
+edition = "2024"
+description = "Fast logging to size-rotated files, with live UDP forwarding. No dependencies."
+license = "MIT"
+publish = false
+
+[dependencies]
+
+[[bench]]
+name = "throughput"
+harness = false
